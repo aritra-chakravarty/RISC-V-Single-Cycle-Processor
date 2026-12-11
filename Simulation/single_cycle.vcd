@@ -1,0 +1,96 @@
+[*]
+[*] GTKWave Analyzer v3.3.48 (w)1999-2013 BSI
+[*] Wed Jun 03 11:23:32 2026
+[*]
+[dumpfile] "D:\icarus\iverilog\bin\single_cycle_core.vcd"
+[dumpfile_mtime] "Wed Jun 03 10:37:23 2026"
+[dumpfile_size] 4386
+[savefile] "D:\Risc_V_Single_cycle_core\single_cycle.vcd"
+[timestart] 0
+[size] 1280 729
+[pos] -113 -113
+*-7.000000 0 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] single_cycle_core_tb.
+[treeopen] single_cycle_core_tb.single_cycle_core.
+[sst_width] 197
+[signals_width] 158
+[sst_expanded] 1
+[sst_vpaned_height] 198
+@28
+single_cycle_core_tb.CLK
+single_cycle_core_tb.RST
+@800200
+-PC
+@22
+single_cycle_core_tb.single_cycle_core.pc.PC[31:0]
+single_cycle_core_tb.single_cycle_core.pc.PC_Next[31:0]
+@1000200
+-PC
+@800200
+-IM
+@22
+single_cycle_core_tb.single_cycle_core.instruction_mem.A[31:0]
+single_cycle_core_tb.single_cycle_core.instruction_mem.RD[31:0]
+@1000200
+-IM
+@800200
+-pc_adder
+@22
+single_cycle_core_tb.single_cycle_core.pc_adder.b[31:0]
+single_cycle_core_tb.single_cycle_core.pc_adder.c[31:0]
+single_cycle_core_tb.single_cycle_core.pc_adder.a[31:0]
+@1000200
+-pc_adder
+@800200
+-sign_extend
+@22
+single_cycle_core_tb.single_cycle_core.extend.IN[31:0]
+single_cycle_core_tb.single_cycle_core.extend.IMM_EXT[31:0]
+@200
+-
+@1000200
+-sign_extend
+@800200
+-Register_file
+@22
+single_cycle_core_tb.single_cycle_core.reg_file.A1[4:0]
+single_cycle_core_tb.single_cycle_core.reg_file.A2[4:0]
+single_cycle_core_tb.single_cycle_core.reg_file.A3[4:0]
+single_cycle_core_tb.single_cycle_core.reg_file.RD2[31:0]
+single_cycle_core_tb.single_cycle_core.reg_file.RD1[31:0]
+@28
+single_cycle_core_tb.single_cycle_core.reg_file.WE3
+@22
+single_cycle_core_tb.single_cycle_core.reg_file.WD3[31:0]
+@1000200
+-Register_file
+@800200
+-ALU
+@22
+single_cycle_core_tb.single_cycle_core.alu.A[31:0]
+single_cycle_core_tb.single_cycle_core.alu.B[31:0]
+@28
+single_cycle_core_tb.single_cycle_core.alu.ALU_control[2:0]
+@22
+single_cycle_core_tb.single_cycle_core.alu.Result[31:0]
+@1000200
+-ALU
+@800200
+-control_unit
+@22
+single_cycle_core_tb.single_cycle_core.cu_unit_top.OP[6:0]
+@28
+single_cycle_core_tb.single_cycle_core.cu_unit_top.Funct3[2:0]
+single_cycle_core_tb.single_cycle_core.cu_unit_top.ALUControl[2:0]
+single_cycle_core_tb.single_cycle_core.cu_unit_top.RegWrite
+@1000200
+-control_unit
+@800200
+-Data_memory
+@22
+single_cycle_core_tb.single_cycle_core.Data_Memory.A[31:0]
+single_cycle_core_tb.single_cycle_core.Data_Memory.RD[31:0]
+@1000200
+-Data_memory
+[pattern_trace] 1
+[pattern_trace] 0
